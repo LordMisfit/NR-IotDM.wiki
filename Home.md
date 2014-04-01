@@ -1,6 +1,6 @@
 So yeah... hi. :P
 
-Welcome to the _**Naferia's Reign: Invasion of the Dark Mistress**,_:_GitHub Wiki_ edition.
+Welcome to the _**Naferia's Reign: Invasion of the Dark Mistress**_:_GitHub Wiki_ edition.
 
 # Installation
 If you download the master zip. You need to do the following
