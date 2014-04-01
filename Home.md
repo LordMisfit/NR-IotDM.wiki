@@ -15,6 +15,7 @@ If you download the master zip. You need to do the following
 
 # Running
 Running NR will depend on which method you took in 2. above above:
- Method 1 [subfolder]. Make a .bat file with the command line "**EDuke32.exe -game_dir _(whatever folder name you used above)_  -map warp**", and use it to run the game. This will have the added bonus of putting you in the special 'start' map as well.
- Method 2a [main folder]. Just run eduke32.exe and it should load at the main menu.
- Method 2b [main folder]. Make a bat file with the command line "eduke32.exe -map warp" if you want access to the special map that allows you to select difficulties 0 and 7-9 and engage a controlled selection of episodes and maps.
+
+Method 1 [subfolder]. Make a .bat file with the command line "**EDuke32.exe -game_dir _(whatever folder name you used above)_  -map warp**", and use it to run the game. This will have the added bonus of putting you in the special 'start' map as well.
+Method 2a [main folder]. Just run eduke32.exe and it should load at the main menu.
+Method 2b [main folder]. Make a bat file with the command line "eduke32.exe -map warp" if you want access to the special map that allows you to select difficulties 0 and 7-9 and engage a controlled selection of episodes and maps.
