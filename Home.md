@@ -8,7 +8,9 @@ If you download the master zip. You need to do the following
 1. It is recommended you make a seperate instance of EDuke32 for NR. The main reason is because the master zip will generally come with it's own version of EDuke32 for purposes of stability and the current SVN you might have might not be of similar stability.
 
 2. Either do one or the other of the following:
+
  a. Extract the master folder's contents into a subfolder under the name "_NR-IotDM_" or whatever name you're most comfortable with. Call it "_kibblesnbits_" if you want, just make sure you remember the folder name.
+
  b. Extract the master folder directly into the main EDuke32 folder you've reserved. Although this might be a bit messier at the moment, it will insure certain files like the eduke32.def in the master folder [along with various other files] will be properly detected. NR has not yet adapted over to the subfolder method above, though others have told me it mostly works if done that way.
 
 3. If you want to use the maps from episodes 5-7, then move the maps in the 'externalmaps' subfolder into your main NR subfolder or the main folder, depending on your method above. 'externalmaps' are considered to be an optional thing bundled with the game, so direct access to them is up to you by moving them into the proper folder.
