@@ -1,7 +1,7 @@
-1. Non-Melee Attacks add [Attack*(4/3)] (133%) to damage instead of [Attack*(3/4)] (75%).
+1. Non-Melee Attacks add {Attack*(4/3)} (133%) to damage instead of {Attack*(3/4)} (75%).
 2. Melee Attacks add ([(Attack*2)*10] +- [(Attack/2)*10]] to damage instead of ([Attack*2] +- [Attack/2]).
 3. Reduce Damage by [100-(Skill Level*10)%], except on Skill 0, where it's reduced by 99%.
-4. Increase Critical Hit Multiplier by [5/4] (125%).
+4. Increase Critical Hit Multiplier by {5/4} (125%).
 5. Alter Damage to other players by (4/3) [133%] for most attacks, or (3/2) [150%] for Biometric Blasts.
 6. Increase Damage from vehicles by (4/3) [133%].
 7. Slow down gameplay speed by various amounts [skill-dependant]
